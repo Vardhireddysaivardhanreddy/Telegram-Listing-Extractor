@@ -1,0 +1,9 @@
+.env
+credentials/
+uploads/
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.session
+*.session-journal

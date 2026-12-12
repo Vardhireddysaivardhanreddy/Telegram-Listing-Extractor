@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-telegram-bot
+python-multipart
+google-generativeai
+gspread
+oauth2client
+requests
+pillow
+python-dotenv
